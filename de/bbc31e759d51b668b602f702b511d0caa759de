@@ -1,0 +1,23 @@
+.claude-plugin/plugin.json
+  s_fc8e182f0f5aa5::t_18669de7bfdba4 8
+.cursor-plugin/plugin.json
+  s_fc8e182f0f5aa5::t_54f5b254ed904f 8
+plugin.json
+  s_fc8e182f0f5aa5::t_5f1f2e60a3e5e2 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "debbc31e759d51b668b602f702b511d0caa759de",
+  "prompts": {},
+  "sessions": {
+    "s_fc8e182f0f5aa5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a47f8ce1-4c67-4069-9f22-dd20d2a5da78",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "yutaro <20573073+yutaro@users.noreply.github.com>"
+    }
+  }
+}
