@@ -14,7 +14,7 @@ With it, the agent can draft an A/B question with your two screenshots, show wha
 | `plugin.json` | Agent Plugins manifest, read by Antigravity, Codex and Kiro. `extensions["com.openai"]` holds what Codex shows. |
 | `mcp.json` | The VibeAsk MCP server over Streamable HTTP. |
 | `mcp_config.json` | The same server for Antigravity. |
-| `assets/logo.png` | The VibeAsk logo. |
+| `assets/` | The VibeAsk logo. |
 
 ## How it works
 
