@@ -1,0 +1,54 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "vibeask",
+  "displayName": "VibeAsk",
+  "description": "Get real players' reactions to the game you are building: ask which of two screens works better and why, then apply the fixes. Answers come from people, and a person approves every spend.",
+  "version": "0.1.105",
+  "author": {
+    "name": "VibeAsk"
+  },
+  "logo": "assets/logo.png",
+  "homepage": "https://vibeask.io/docs/skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "playtest",
+    "playtesting",
+    "player feedback",
+    "game feedback",
+    "real players",
+    "a/b test",
+    "title screen",
+    "store capsule",
+    "itch.io",
+    "game jam"
+  ],
+  "suggestedPrompts": [
+    "Ask real players which of my two title screens works better, and why",
+    "Show what my VibeAsk Team can still spend",
+    "Read the answers to my latest VibeAsk question and list the fixes"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "VibeAsk",
+        "shortDescription": "Ask real players which of two game screens works better, and why.",
+        "longDescription": "Get real players' reactions to the game you are building: ask which of two screens works better and why, then apply the fixes. Answers come from people, and a person approves every spend.",
+        "developerName": "VibeAsk",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://vibeask.io",
+        "privacyPolicyURL": "https://vibeask.io/privacy",
+        "termsOfServiceURL": "https://vibeask.io/terms",
+        "defaultPrompt": [
+          "Ask real players which of my two title screens works better, and why"
+        ],
+        "brandColor": "#0D100D",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}
