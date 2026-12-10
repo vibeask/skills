@@ -1,0 +1,39 @@
+.claude-plugin/marketplace.json
+  s_35992c162dfe7d::t_7bf7c396b639f1 1-12
+.claude-plugin/plugin.json
+  s_35992c162dfe7d::t_ae7633b27a7b64 1-16
+.cursor-plugin/plugin.json
+  s_35992c162dfe7d::t_307aa755511519 1-17
+LICENSE
+  s_35992c162dfe7d::t_2eef9878ea6023 1-176
+NOTICE
+  s_35992c162dfe7d::t_ecbb385002e7a3 1-5
+README.md
+  s_35992c162dfe7d::t_a149cdec622456 1-60
+SECURITY.md
+  s_35992c162dfe7d::t_6ca7cee0647df5 1-19
+gemini-extension.json
+  s_35992c162dfe7d::t_ea5009db7f3558 1-10
+mcp.json
+  s_35992c162dfe7d::t_125b3c4eb66a81 1-9
+mcp_config.json
+  s_35992c162dfe7d::t_cb105bbad3434a 1-7
+plugin.json
+  s_35992c162dfe7d::t_c48d6fcb59ce53 1-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "5380f41f318ccaf262fe08cb4d234b5982f9ebf3",
+  "prompts": {},
+  "sessions": {
+    "s_35992c162dfe7d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1b01da47-f364-4762-923b-2f0d7627b48c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "yutaro <20573073+yutaro@users.noreply.github.com>"
+    }
+  }
+}
