@@ -8,6 +8,7 @@
     "name": "VibeAsk"
   },
   "logo": "assets/logo.png",
+  "repository": "https://github.com/vibeask/skills",
   "homepage": "https://vibeask.io/docs/skills",
   "license": "Apache-2.0",
   "keywords": [

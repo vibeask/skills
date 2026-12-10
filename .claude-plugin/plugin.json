@@ -5,6 +5,7 @@
   "description": "Get real players' reactions to the game you are building: ask which of two screens works better and why, then apply the fixes. Answers come from people, and a person approves every spend.",
   "version": "0.1.105",
   "author": { "name": "VibeAsk" },
+  "repository": "https://github.com/vibeask/skills",
   "homepage": "https://vibeask.io/docs/skills",
   "documentationUrl": "https://vibeask.io/docs/skills",
   "supportUrl": "https://vibeask.io/contact",
