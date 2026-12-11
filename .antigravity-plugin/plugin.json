@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "vibeask",
+  "displayName": "VibeAsk",
+  "description": "Get real players' reactions to the game you are building: ask which of two screens works better and why, then apply the fixes. Answers come from people, and a person approves every spend.",
+  "version": "0.1.107",
+  "author": {
+    "name": "VibeAsk"
+  },
+  "logo": "assets/logo.png",
+  "repository": "https://github.com/vibeask/skills",
+  "homepage": "https://vibeask.io/docs/skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "playtest",
+    "playtesting",
+    "player feedback",
+    "game feedback",
+    "real players",
+    "a/b test",
+    "title screen",
+    "store capsule",
+    "itch.io",
+    "game jam"
+  ],
+  "suggestedPrompts": [
+    "Ask real players which of my two title screens works better, and why",
+    "Show what my VibeAsk Team can still spend",
+    "Read the answers to my latest VibeAsk question and list the fixes"
+  ]
+}

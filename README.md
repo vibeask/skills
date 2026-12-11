@@ -11,7 +11,8 @@ With it, the agent can draft an A/B question with your two screenshots, show wha
 | `.claude-plugin/` | Claude Code plugin and marketplace manifests. |
 | `.cursor-plugin/plugin.json` | Cursor plugin manifest. Cursor finds the server in `mcp.json`. |
 | `gemini-extension.json` | Gemini CLI extension manifest. |
-| `plugin.json` | Agent Plugins manifest, read by Antigravity, Codex and Kiro. `extensions["com.openai"]` holds what Codex shows. |
+| `plugin.json` | Agent Plugins 1.0 manifest, read by GitHub Copilot CLI, Kiro and Codex. `extensions["com.openai"]` holds what Codex shows. |
+| `.antigravity-plugin/plugin.json` | Antigravity's manifest, with the name, logo and suggested prompts it shows. Antigravity reads it before `plugin.json`. |
 | `mcp.json` | The VibeAsk MCP server over Streamable HTTP. |
 | `mcp_config.json` | The same server for Antigravity. |
 | `assets/` | The VibeAsk logo. |
@@ -34,6 +35,9 @@ gemini extensions install https://github.com/vibeask/skills
 agy plugin install https://github.com/vibeask/skills
 # Codex CLI (then open /plugins and install vibeask)
 codex plugin marketplace add vibeask/skills
+# GitHub Copilot CLI
+copilot plugin marketplace add vibeask/skills
+copilot plugin install vibeask@vibeask
 # Devin CLI, Devin Desktop and Windsurf
 devin plugins install vibeask/skills
 ```

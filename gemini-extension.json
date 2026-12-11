@@ -1,6 +1,6 @@
 {
   "name": "vibeask",
-  "version": "0.1.105",
+  "version": "0.1.107",
   "description": "Get real players' reactions to the game you are building: ask which of two screens works better and why, then apply the fixes. Answers come from people, and a person approves every spend.",
   "mcpServers": {
     "vibeask": {
