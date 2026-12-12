@@ -42,6 +42,8 @@ copilot plugin install vibeask@vibeask
 devin plugins install vibeask/skills
 ```
 
+Kiro: [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=vibeask&config=%7B%22url%22%3A%22https%3A%2F%2Fvibeask.io%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
 Restart or reload the host afterwards.
 
 Without a plugin, add `https://vibeask.io/mcp` to your host as a remote MCP server. Each host's steps are at https://vibeask.io/docs/skills.
@@ -54,6 +56,12 @@ The VibeAsk Agent Skill, which walks the agent through a question step by step w
 
 - Treat a host approval card (Allow once, Always allow, pre-approved) as approval on VibeAsk. Approving a price, adding funds, and raising a limit happen on the VibeAsk Web, by a person.
 - Add player answers and AI feedback together, or present one as the other.
+
+## Privacy and support
+
+- Privacy policy: https://vibeask.io/privacy
+- Terms: https://vibeask.io/terms
+- Support: https://vibeask.io/contact
 
 ## License
 
