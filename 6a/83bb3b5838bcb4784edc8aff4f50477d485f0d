@@ -1,0 +1,19 @@
+README.md
+  s_a692dd65a71b1e::t_ccbff8f78a59b6 45-46,60-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "6a83bb3b5838bcb4784edc8aff4f50477d485f0d",
+  "prompts": {},
+  "sessions": {
+    "s_a692dd65a71b1e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b7f8e9f8-bbd5-4c2d-85d9-b2b65fd90bcc",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "yutaro <20573073+yutaro@users.noreply.github.com>"
+    }
+  }
+}
