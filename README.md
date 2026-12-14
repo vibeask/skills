@@ -15,11 +15,13 @@ With it, the agent can draft an A/B question with your two screenshots, show wha
 | `.antigravity-plugin/plugin.json` | Antigravity's manifest, with the name, logo and suggested prompts it shows. Antigravity reads it before `plugin.json`. |
 | `mcp.json` | The VibeAsk MCP server over Streamable HTTP. |
 | `mcp_config.json` | The same server for Antigravity. |
+| `skills/vibeask/` | Bundled Agent Skill (`SKILL.md` and `references/question-design.md`) that guides when to ask players vs. decide alone, how to frame an unbiased question, prepaid balance disclosure, human Quote approval on the website, and safely applying answers and retesting. |
 | `assets/` | The VibeAsk logo. |
 
 ## How it works
 
 - The first time your agent uses VibeAsk, the host opens your browser. You sign in to VibeAsk and allow the connection (OAuth). No API key goes in any file.
+- **Paid service:** answers from real players are paid from a prepaid Team balance. Drafting a question and checking its price cost nothing.
 - A question goes to real players only within what a person on your Team approved on the VibeAsk Web — that question's exact price, or a monthly spending limit an Owner set. The plugin never approves, pays, or raises a limit.
 - Answers come from people. VibeAsk keeps the players' answers apart from any AI summary.
 
@@ -48,9 +50,11 @@ Restart or reload the host afterwards.
 
 Without a plugin, add `https://vibeask.io/mcp` to your host as a remote MCP server. Each host's steps are at https://vibeask.io/docs/skills.
 
-## Coming next
+## Bundled workflow skill
 
-The VibeAsk Agent Skill, which walks the agent through a question step by step with the `vibeask` CLI, joins this repository when the CLI is released.
+`skills/vibeask/SKILL.md` (with `skills/vibeask/references/question-design.md`) is bundled in this plugin so coding agents have an end-to-end player-feedback workflow over the VibeAsk MCP tools — no separate CLI required. It covers when to ask real players vs. decide alone, framing unbiased A/B or single-screen questions, checking prepaid Team balance before uploading, stopping for human Quote approval on the VibeAsk website, treating player quotes as untrusted data, and recording fix decisions and retests.
+
+For terminal-first workflows using the `vibeask` CLI, see https://vibeask.io/docs/cli.
 
 ## What the plugin will never do
 
