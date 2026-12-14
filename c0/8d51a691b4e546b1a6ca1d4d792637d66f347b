@@ -1,0 +1,29 @@
+.antigravity-plugin/plugin.json
+  s_35992c162dfe7d::t_273ae9e1503aef 6
+.claude-plugin/plugin.json
+  s_35992c162dfe7d::t_d448d51e6db798 6
+.cursor-plugin/plugin.json
+  s_35992c162dfe7d::t_384e3097e50257 4
+gemini-extension.json
+  s_35992c162dfe7d::t_c430164426a09c 3
+plugin.json
+  s_35992c162dfe7d::t_79d2caf3d5aad2 5
+skills/vibeask/SKILL.md
+  s_35992c162dfe7d::t_e2fd7daa920bb3 6,63-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "c08d51a691b4e546b1a6ca1d4d792637d66f347b",
+  "prompts": {},
+  "sessions": {
+    "s_35992c162dfe7d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1b01da47-f364-4762-923b-2f0d7627b48c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "yutaro <20573073+yutaro@users.noreply.github.com>"
+    }
+  }
+}
